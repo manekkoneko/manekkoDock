@@ -3,7 +3,7 @@
 どこにでも置ける、タブ式のフローティングドック for Mac。
 懐かしの DragThing のようなランチャーを、現代の macOS で使いたくて作りました。
 
-![Application タブのドック](images/application-dock.png)
+<p align="center"><img src="images/application-dock.png" width="540" alt="Application タブのドック"></p>
 
 ![デスクトップに配置した複数のドック](images/desktop-expanded.png)
 
@@ -23,7 +23,7 @@
 
 ## スクリーンショット
 
-<img src="images/folder-dock.png" width="49%" alt="カスタムアイコンと色を付けたフォルダドック"> <img src="images/url-dock.png" width="49%" alt="URL タイルを並べたドック">
+<p align="center"><img src="images/folder-dock.png" width="250" alt="カスタムアイコンと色を付けたフォルダドック"> <img src="images/url-dock.png" width="500" alt="URL タイルを並べたドック"></p>
 
 <img src="images/item-settings-ja.png" width="49%" alt="アイテム設定画面"> <img src="images/trash-menu.png" width="49%" alt="ゴミ箱アイテムの右クリックメニュー">
 
@@ -65,9 +65,7 @@ manekkoDock は利用データを収集しません。ネットワーク通信�
 
 ## 応援について
 
-manekkoDock は無料です。
-
-<!-- TODO: Ko-fi のページができたらリンクを貼る -->
+manekkoDock は無料です。気に入っていただけたら、[Ko-fi](https://ko-fi.com/manekkoneko) での応援（投げ銭）を歓迎します。
 
 ## ライセンス
 
@@ -79,7 +77,7 @@ manekkoDock は無料です。
 
 A tabbed floating dock for Mac that you can place anywhere on screen — a launcher in the spirit of the classic DragThing, built for modern macOS.
 
-![A dock on the Application tab](images/application-dock.png)
+<p align="center"><img src="images/application-dock.png" width="540" alt="A dock on the Application tab"></p>
 
 ![Multiple docks placed on the desktop](images/desktop-expanded.png)
 
@@ -99,7 +97,7 @@ A tabbed floating dock for Mac that you can place anywhere on screen — a launc
 
 ## Screenshots
 
-<img src="images/folder-dock.png" width="49%" alt="A folder dock with custom icons and colours"> <img src="images/url-dock.png" width="49%" alt="A dock of URL tiles">
+<p align="center"><img src="images/folder-dock.png" width="250" alt="A folder dock with custom icons and colours"> <img src="images/url-dock.png" width="500" alt="A dock of URL tiles"></p>
 
 <img src="images/item-settings-ja.png" width="49%" alt="Item settings (Japanese UI)"> <img src="images/trash-menu.png" width="49%" alt="Trash item context menu">
 
@@ -141,9 +139,7 @@ Please report bugs and requests via [Issues](https://github.com/manekkoneko/mane
 
 ## Support the project
 
-manekkoDock is free.
-
-<!-- TODO: Ko-fi link -->
+manekkoDock is free. If you enjoy it, tips via [Ko-fi](https://ko-fi.com/manekkoneko) are very welcome.
 
 ## License
 
