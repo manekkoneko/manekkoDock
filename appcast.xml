@@ -3,13 +3,13 @@
   <channel>
     <title>manekkoDock</title>
     <item>
-      <title>Version 0.99.29</title>
-      <pubDate>Mon, 14 Dec 2026 14:50:09 +0000</pubDate>
-      <sparkle:version>0.99.29</sparkle:version>
-      <sparkle:shortVersionString>0.99.29</sparkle:shortVersionString>
+      <title>Version 0.99.37</title>
+      <pubDate>Wed, 16 Dec 2026 13:59:29 +0000</pubDate>
+      <sparkle:version>0.99.37</sparkle:version>
+      <sparkle:shortVersionString>0.99.37</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
       <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-      <enclosure url="https://manekkoneko.github.io/manekkoDock/manekkoDock_0.99.29.zip" sparkle:edSignature="ZJ45nOd3Vh++x55DUlpZcpbGzvCHZ89yj40ahE5Kbfrq+JDQjw7AYTci1X+MaORMukzN735xYYiHMHaKah8RDQ==" length="3943608" type="application/octet-stream"/>
+      <enclosure url="https://manekkoneko.github.io/manekkoDock/manekkoDock_0.99.37.zip" sparkle:edSignature="+3TXlN/rNLV+1PcBSEtuibbLza0raZVcd9sGOIlJpt0q8LcDO2Tx6NEpoCg+8qKVFUHiyt4wihCy6LSosl9eAA==" length="4033873" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
